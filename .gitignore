@@ -1,0 +1,19 @@
+.venv/
+.env
+__pycache__/
+.paddlex-cache/
+.rapidocr/
+models/handwriting/inference.onnx
+models/handwriting/model/ppocrv5_korean_dict.txt
+models/handwriting/.cache/
+models/ollama/*.gguf
+ocr-results/
+results/
+*.pyc
+.DS_Store
+# Local environment
+.env
+.venv/
+__pycache__/
+.DS_Store
+.paddlex-cache/

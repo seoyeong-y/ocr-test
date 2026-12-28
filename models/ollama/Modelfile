@@ -1,0 +1,5 @@
+FROM ./ko-hand-ocr-vl-Q8_0.gguf
+FROM ./mmproj-ko-hand-ocr-vl-F16.gguf
+PARAMETER temperature 0
+PARAMETER top_k 1
+PARAMETER num_ctx 4096
